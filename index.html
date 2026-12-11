@@ -1,0 +1,150 @@
+<html>
+  
+  <head>
+    <title> Madhavendra's Portfolio </title>
+    <link rel="stylesheet" href="index.css">
+  </head>
+  
+  <body>
+    
+    <!--Header is a container tag-->
+    <header>
+      <h1> Madhavendra Singh Bhadoria </h1>
+      <p> MCA Specialization in MERN Full Stack Development | Passionate Web Developer </p>
+    </header>
+    
+    <!-- nav tag is used to create a navigation bar-->
+    <!-- nav stands for navigation-->
+    <nav>
+     <ul>
+       <!-- a is short for Anchor, which helps to create links in HTML-->
+       <!-- li is short for LIST ITEM, which helps to create the items inside the LIST in HTML-->
+       <li><a href="#">Education</a></li>
+       <li><a href="#">Projects</a></li>
+       <li><a href="#">Experience</a></li>
+       <li><a href="#">Achievements</a></li>
+       <li><a href="#">Skills</a></li>
+       <li><a href="#">Certifications</a></li>
+       <li><a href="#">Hobbies</a></li>
+       <li><a href="#">Contact</a></li>
+       <li><a href="#" onClick="showAdminSection()">Admin Login</a></li> <!-- This would be a JS implementation-->
+       
+      </ul>
+    </nav>
+    
+    <button id="toggle-theme">Toggle Theme</button> 
+     
+    <!-- Main is another container tag, you can use div instead-->
+    <main>
+      
+      <section id="education" class="section">
+        <h2> Education </h2>
+        
+        <!--section and div both are container tags-->
+        <!-- they in themselves do not have any function-->
+        <!--They just act as holders for the other tags we write inside of them-->
+        <div class="edu-item">
+          <h3> Master of Computer Application (MCA)</h3>
+          <p> AKTU University, 2023-2025</p>
+        </div>
+        
+        <div class="edu-item">
+          <h3> Bachelor of Business Administration</h3>
+          <p> CSJM University,Kanpur</p>
+        </div>
+        
+        <div class="edu-item">
+          <h3> ST. Xavier high School</h3>
+          <p> BHEL Jhansi</p>
+        </div>
+        
+      </section>
+      
+      <!-- Education sections ends here-->
+      
+      <section id="projects" class="section">
+        <h2> Projects </h2>
+        
+        <!--section and div both are container tags-->
+        <!-- they in themselves do not have any function-->
+        <!--They just act as holders for the other tags we write inside of them-->
+        <div class="">
+          <h3> E-Commerce Apparel Website</h3>
+          <p>Developed an user-friendly end-to-end e-commerce web application using HTML,CSS,Javascript for product browsing ,selection and checkout </p>
+        </div>
+        
+        <div class="">
+          <h3> Personal Portfolio</h3>
+          <p>Developed my personal portfolio using HTML, CSS and JS.</p>
+        </div>
+        
+      </section>
+      
+      <!-- Projects section ends here-->
+      
+      <section id="experience" class="section">
+        <h2> Technical Skills and Certifications </h2>
+        <!--section and div both are container tags-->
+        <!-- they in themselves do not have any function-->
+        <!--They just act as holders for the other tags we write inside of them-->
+        <div class="">
+          <h3> MERN Full Stack</h3>
+          <p> Trained in Frontend using React, Backend Using Node.JS, ExpressJS and have Certifications in year (2025-2026)</p>
+        </div>
+        
+        <div class="">
+          <h3></h3>
+          <p> Web Development using Javascript,Bootstrap,CSS,HTML</p>
+          <p> Certifications in Web Development(2025)</p>
+        </div>
+        
+      </section>
+      
+      <section id="contact" class="section">
+        <h2> Contact Me </h2>
+        <form id = "contact-form">
+          <label> Name </label>
+          <input type="text" id="name" placeholder="Your name..." required>
+          <label> Email </label>
+          <input type="email" id="email" placeholder="Your email..." required>
+          <label> Your message </label>
+          <textarea id="message" placeholder="Your message..." required></textarea> 
+          <div class="contactbtn">
+          <button id="submit">Send</button>
+          </div>
+        </form>
+      </section>
+      
+      <!-- Contact Me section ends here-->
+      
+      <section id="admin-login" class="section">
+        <h2> Admin Login </h2>
+        <form id = "admin-form">
+          <label> Username </label>
+          <input type="text" id="username" required>
+          <label> Password </label>
+          <input type="password" id="password" required>
+          <button type="submit">Login</button> <!-- This is required to make a submit event in JS-->
+        </form>
+      </section>
+      <!-- Admin login section ends here-->
+      
+      <section id="admin-section" class="section">
+        <h2>User Responses</h2>
+        <div id="user-responses">
+        
+        </div>
+      </section>  
+
+      <script src="index.js"></script>
+     
+      
+      
+    </main>
+    
+  </body>
+  
+  
+</html><html>
+  
+ 
